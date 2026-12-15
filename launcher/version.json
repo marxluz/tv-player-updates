@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2",
-  "notes": "Tela inicial em blocos (pequeno, médio, largo) com música, clima, fotos e calendário. 7 paletas de cor.",
-  "apk": "https://raw.githubusercontent.com/marxluz/tv-player-updates/main/launcher/Lume-2.apk"
+  "versionCode": 3,
+  "versionName": "0.3",
+  "notes": "Arraste os blocos pra mudar de lugar (segurar e soltar abre o menu). Barra de letras removida da lista de apps.",
+  "apk": "https://raw.githubusercontent.com/marxluz/tv-player-updates/main/launcher/Lume-3.apk"
 }
