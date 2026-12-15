@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "3.1",
-  "notes": "TV 3D com a traseira afunilada, flutuação suave sem borrão, sem sombra, botões ⏮ ⏯ ⏭ no app e diagnóstico dos botões do widget.",
-  "apk": "https://raw.githubusercontent.com/marxluz/tv-player-updates/main/TV-Player-4.apk"
+  "versionCode": 5,
+  "versionName": "3.2",
+  "notes": "TV com formato de tubo de verdade (traseira abaulada e pescoço do tubo). Botões do widget corrigidos: se o 3D falhar no celular, o widget cai pro modo 2D e os controles continuam funcionando.",
+  "apk": "https://raw.githubusercontent.com/marxluz/tv-player-updates/main/TV-Player-5.apk"
 }
