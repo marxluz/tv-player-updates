@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1",
-  "notes": "Primeira versão do Lume.",
-  "apk": "https://raw.githubusercontent.com/marxluz/tv-player-updates/main/launcher/Lume-1.apk"
+  "versionCode": 2,
+  "versionName": "0.2",
+  "notes": "Tela inicial em blocos (pequeno, médio, largo) com música, clima, fotos e calendário. 7 paletas de cor.",
+  "apk": "https://raw.githubusercontent.com/marxluz/tv-player-updates/main/launcher/Lume-2.apk"
 }
