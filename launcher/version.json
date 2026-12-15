@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "notes": "Arraste os blocos pra mudar de lugar (segurar e soltar abre o menu). Barra de letras removida da lista de apps.",
-  "apk": "https://raw.githubusercontent.com/marxluz/tv-player-updates/main/launcher/Lume-3.apk"
+  "versionCode": 4,
+  "versionName": "0.4",
+  "notes": "Visual retrofuturista, blocos bem arredondados, player de música quadrado, modo edição (× remove, ⤡ muda tamanho, arrastar direto) e correção das piscadas.",
+  "apk": "https://raw.githubusercontent.com/marxluz/tv-player-updates/main/launcher/Lume-4.apk"
 }
